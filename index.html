@@ -33,6 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="mesa.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -156,20 +157,34 @@
 
 <main>
 
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <img class="hero-bg" src="img/hero.jpg" alt="Arroz alicantino recién hecho" />
-  <div class="wrap">
-    <div class="hero-inner">
-      <p class="eyebrow">San Vicente del Raspeig · Alicante</p>
-      <h1>Arroces alicantinos y <em>tapas mediterráneas</em></h1>
-      <p class="lead">Un restaurante familiar con más de 30 años de historia, donde los productos de cercanía, el trato amable y las recetas tradicionales son los protagonistas.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="tel:+34965670550">Reservar mesa</a>
-        <a class="btn btn-ghost light" href="nuestra-esencia.html">Nuestra esencia</a>
-      </div>
+<!-- ============ HERO: mesa giratoria de arroces ============ -->
+<section class="mesa" id="mg-hero">
+  <div class="mg-stage" id="mg-stage" role="group" aria-label="Mesa giratoria de arroces. Arrastra o usa las flechas para cambiar de arroz.">
+    <div class="mg-table" id="mg-table"><canvas id="mg-wood" width="1200" height="1200"></canvas></div>
+    <div class="mg-light" id="mg-light"></div>
+  </div>
+  <div class="mg-scrim"></div>
+  <div class="mg-copy">
+    <h1 class="mg-eyebrow">Arroces alicantinos y tapas mediterráneas</h1>
+    <div class="mg-swap" id="mg-swap" aria-live="polite">
+      <p class="mg-kicker" id="mg-kicker">Arroz del</p>
+      <h2 class="mg-name" id="mg-name">Senyoret</h2>
+      <p class="mg-desc" id="mg-desc">Todo el marisco pelado y limpio sobre un arroz fino y seco. Para disfrutarlo sin mancharse las manos.</p>
+      <ul class="mg-chips" id="mg-chips"><li>Gamba pelada</li><li>Sepia</li><li>Fumet de roca</li></ul>
+    </div>
+    <div class="mg-actions">
+      <a class="mg-btn" href="tel:+34965670550">Reservar mesa · 965 670 550</a>
+      <a class="mg-link" href="nuestra-esencia.html">Nuestra esencia</a>
+    </div>
+    <div class="mg-pager">
+      <button type="button" id="mg-prev" aria-label="Arroz anterior">←</button>
+      <span class="mg-count"><span id="mg-num">01</span> <span class="mg-total">/ 05</span></span>
+      <button type="button" id="mg-next" aria-label="Arroz siguiente">→</button>
     </div>
   </div>
+  <div class="mg-hint"><i>↔</i> Arrastra para girar la mesa</div>
+  <p class="mg-sample">Imágenes ilustrativas</p>
+  <div class="mg-dots" id="mg-dots"></div>
 </section>
 
 <!-- ============ RESEÑAS ============ -->
@@ -310,6 +325,7 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="mesa.js"></script>
 <script src="reviews-data.js"></script>
 <script src="reviews.js"></script>
 <script src="cookies.js"></script>
