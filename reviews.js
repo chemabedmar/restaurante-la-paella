@@ -21,12 +21,13 @@
     grid.innerHTML = data.slice(0, MAX).map(r => `<article class="review reveal in">
         <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
         <blockquote>“${esc(r.text)}”</blockquote>
-        <div class="who"><strong>${esc(r.author)}</strong></div>
+        <div class="who"><strong>${esc(r.author)}</strong>${r.when ? esc(r.when) : ''}</div>
       </article>`).join('');
   }
   const meta = document.querySelector('[data-reviews-rating]');
   if (meta && rating) {
-    meta.textContent = String(rating.value).replace('.', ',') + ' de 5 · ' + String(rating.count).replace(/\B(?=(\d{3})+$)/g, '.') + ' reseñas en Google';
+    const target = meta.querySelector('a') || meta;
+    target.textContent = String(rating.value).replace('.', ',') + ' de 5 · ' + String(rating.count).replace(/\B(?=(\d{3})+$)/g, '.') + ' reseñas en Google';
   }
 
   // ---------- 2. Datos estructurados (SEO + IA) ----------
