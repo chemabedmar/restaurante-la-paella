@@ -15,7 +15,7 @@ Réplica estática del sitio web de **Restaurante La Paella** (Alicante), lista 
 | `script.js` | Menú móvil y animaciones |
 | `cookies.js` | Banner de consentimiento de cookies + analítica |
 | `reviews-data.js` | **Tus reseñas** (edita aquí para añadir / cambiar) |
-| `reviews.js` | Módulo que muestra las reseñas de 4 y 5 estrellas |
+| `reviews.js` | Módulo que destaca las reseñas de 5 estrellas más recientes |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | SEO / indexación en Google e IA |
 
 ## Cómo publicarlo en GitHub Pages
@@ -48,20 +48,14 @@ Tu ID de Google Analytics **`G-TLWJNW33TY`** ya está configurado en `cookies.js
 
 El visitante puede cambiar su decisión en cualquier momento desde el enlace **"Configurar cookies"** del pie de página.
 
-## Reseñas (4 y 5 estrellas)
+## Reseñas (5 estrellas de Google)
 
-La página de inicio muestra automáticamente **solo las reseñas de 4 y 5 estrellas**, ordenadas de la más reciente a la más antigua.
+La página de inicio destaca las **reseñas de 5 estrellas más recientes** de la ficha de Google: solo el nombre y un extracto literal.
 
-Para añadir o editar reseñas, abre **`reviews-data.js`** y modifica la lista. Cada reseña tiene este formato:
+Para actualizarlas, abre **`reviews-data.js`** y añade las nuevas arriba (la lista va de la más reciente a la más antigua). No inventes nombres ni textos:
 
 ```js
-{
-  rating: 5,                       // estrellas (1-5); las de 1-3 no se muestran
-  author: "Nombre del cliente",
-  date: "2025-06-18",              // AAAA-MM-DD (sirve para ordenar)
-  text: "Texto de la reseña.",
-  url: "https://maps.app.goo.gl/..." // enlace a Google (opcional)
-}
+{ rating: 5, author: "Nombre tal cual sale en Google", text: "Extracto literal de la reseña." }
 ```
 
 Las reseñas también se incluyen como **datos estructurados (Schema.org)**, de modo que Google puede mostrar las estrellas en los resultados de búsqueda y los asistentes de IA pueden citarlas.

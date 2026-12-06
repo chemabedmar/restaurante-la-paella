@@ -283,6 +283,7 @@ p:last-child { margin-bottom: 0; }
   background: var(--saffron);
 }
 .reviews-title { font-size: clamp(2rem, 4vw, 3rem); }
+.reviews-rating { margin: 0.9rem 0 0; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
 .reviews-cta { text-align: center; margin-top: clamp(32px, 4vw, 48px); }
 .reviews-grid {
   display: grid;

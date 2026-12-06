@@ -1,59 +1,35 @@
 // ============================================================
-//  Restaurante La Paella — Reseñas
+//  Restaurante La Paella — Reseñas de Google
 //  ------------------------------------------------------------
-//  Añade aquí tus reseñas. El módulo mostrará automáticamente
-//  SOLO las de 4 y 5 estrellas, ordenadas de la más reciente
-//  a la más antigua. Edita / añade objetos a esta lista.
+//  Reseñas REALES de la ficha de Google del restaurante,
+//  copiadas el 6 de diciembre de 2026 y ordenadas de la más
+//  reciente a la más antigua. No inventes ni retoques nada:
+//  el nombre es el que muestra Google y el texto es un extracto
+//  literal de la reseña ("…" marca dónde se ha recortado).
 //
-//  Campos:
+//  Para actualizar: añade las nuevas ARRIBA, en este formato.
 //    rating  → número de estrellas (1-5)
-//    author  → nombre de quien la escribe
-//    date    → fecha en formato AAAA-MM-DD (para ordenar)
-//    text    → texto de la reseña
-//    url     → enlace a la reseña en Google (opcional)
+//    author  → nombre tal cual aparece en Google
+//    text    → extracto literal de la reseña
 // ============================================================
 
+// Nota media y número de reseñas de la ficha de Google (6/12/2026)
+window.LP_RATING = { value: 4.3, count: 1196 };
+
 window.LP_REVIEWS = [
-  {
-    rating: 5,
-    author: "Nuria Belda",
-    date: "2026-08-23",
-    text: "Comimos en familia y salimos encantados. El arroz del senyoret, en su punto exacto, y un servicio atento sin agobiar. De lo mejor de San Vicente.",
-    url: "https://maps.app.goo.gl/wKK985CUQHAPB2dX6"
-  },
-  {
-    rating: 5,
-    author: "Sergio Navarro",
-    date: "2026-08-09",
-    text: "Producto fresco, cocina honesta y un trato familiar que se nota. Las tapas para empezar y el arroz a banda para compartir: perfecto.",
-    url: "https://maps.app.goo.gl/SQvAb6a96hkcwhP96"
-  },
-  {
-    rating: 5,
-    author: "Elena Ferrándiz",
-    date: "2026-07-26",
-    text: "Volvemos cada verano y nunca falla. Arroces alicantinos de verdad, raciones generosas y precio muy razonable. Merece la pena reservar.",
-    url: "https://maps.app.goo.gl/NQoZ3rTGwEEcDpBf6"
-  },
-  {
-    rating: 5,
-    author: "Javier Ortuño",
-    date: "2026-07-11",
-    text: "Celebramos una comida familiar y quedaron todos contentos. La paella de marisco espectacular y los postres caseros, un acierto.",
-    url: "https://maps.app.goo.gl/tTMEPfyHep7sGcgN9"
-  },
-  {
-    rating: 4,
-    author: "Marta Lillo",
-    date: "2026-06-28",
-    text: "Muy buena relación calidad-precio. Sitio tranquilo para comer con calma y personal muy amable. Volveremos a probar otros arroces.",
-    url: "https://maps.app.goo.gl/wKK985CUQHAPB2dX6"
-  },
-  {
-    rating: 5,
-    author: "Carmen Ribera",
-    date: "2026-06-14",
-    text: "El mejor arroz del senyoret que he probado en Alicante. Producto fresquísimo y un trato de diez. Volveremos seguro.",
-    url: "https://maps.app.goo.gl/SQvAb6a96hkcwhP96"
-  }
+  { rating: 5, author: "A. González Sánchez", text: "Viva la torrija de La Paella!!!" },
+  { rating: 5, author: "Aa Aa (Fa)", text: "La paella estaba buenísima, con mucho sabor y una ración más que generosa. Pedimos para cuatro personas y, aun siendo cuatro de buen comer, nos sobró bastante." },
+  { rating: 5, author: "Mar Benito", text: "Me parece un sitio donde la calidad/precio cumple perfectamente su papel. Resaltar la amabilidad y servicialidad y profesionalidad de Estefania." },
+  { rating: 5, author: "Jenry Fonseca Herrera", text: "…la comida espectacular un arros con costra, unos calamares a la romana, las croquetas de rabo de toro…" },
+  { rating: 5, author: "Enric LopezC", text: "No te pierdas el menú y la carta. Bravo por la atención al cliente." },
+  { rating: 5, author: "Diamond Jeffry", text: "La comida muy buena, ademas de esto los precios bastante buenos también, opciones para hincharse a comer y el trato muy amable, ambiente muy rústica que gusta y paella TOP" },
+  { rating: 5, author: "Renate Eifler", text: "Vuelvo enseguida." },
+  { rating: 5, author: "Javier Martinez", text: "Todo perfecto" },
+  { rating: 5, author: "Jose Santiago Martinez-Abarca Navarro", text: "Servicio muy bueno." },
+  { rating: 5, author: "Sara Martí", text: "Muy bueno todo, volveremos. Lo recomendamos sin duda." },
+  { rating: 5, author: "pepgrillett", text: "Un sitio recomendable para comer paella…" },
+  { rating: 5, author: "E. Albert", text: "Buen sitio para comer desde hace muchos años. Un restaurante que no falla nunca…" },
+  { rating: 5, author: "Isa Martínez", text: "Pedimos una paella de pescado y estaba buenísima. Precio razonable" },
+  { rating: 5, author: "Panchito Rutier Mtnez", text: "Lugar excepcional donde disfrutar en familia de una gran variedad de arroces, entrantes y postres, buenísimos" },
+  { rating: 5, author: "Juan Gabriel Gallardo López", text: "Si vas por San Vicente del Raspeig y quieres comer o cenar es parada obligada." }
 ];
