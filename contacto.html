@@ -32,6 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -99,11 +100,8 @@
           <img src="img/contacto.jpg" alt="Restaurante La Paella" style="aspect-ratio:4/3;" />
         </div>
         <div class="map-frame">
-          <iframe
-            title="Mapa de Restaurante La Paella"
-            src="https://www.google.com/maps?q=Calle%20Portugal%201%2C%20San%20Vicente%20del%20Raspeig%2C%2003450%20Alicante&output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div id="mapa" role="img" aria-label="Mapa con la ubicación de Restaurante La Paella y lugares de referencia cercanos"></div>
+          <a class="map-open" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante+La+Paella&amp;destination_place_id=ChIJm7Tg3682Yg0RYYbSY5gIsSc" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
       </div>
     </div>
@@ -155,6 +153,8 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="mapa.js"></script>
 <script src="cookies.js"></script>
 </body>
 </html>
