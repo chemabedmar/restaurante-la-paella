@@ -696,3 +696,89 @@ p:last-child { margin-bottom: 0; }
   .cookie-actions { width: 100%; }
   .cookie-actions .btn { flex: 1; justify-content: center; }
 }
+
+/* =========================================================
+   Menús (Navidad y grupos) — portada
+   ========================================================= */
+.menus { background: var(--cream); }
+.menus .section-head { margin-bottom: clamp(28px, 4vw, 44px); }
+.menu-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: clamp(24px, 3vw, 36px); }
+.menus:not(.js-on) .menu-tabs { display: none; }
+.menu-tabs button {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer;
+  font-family: var(--sans); color: var(--ink); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px; padding: 0.7rem 1.6rem;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.menu-tabs button strong { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.menu-tabs button span { font-size: 0.8rem; color: var(--ink-soft); }
+.menu-tabs button:hover { border-color: var(--paprika); }
+.menu-tabs button[aria-selected="true"] { background: var(--paprika); border-color: var(--paprika); color: #FBF5EA; }
+.menu-tabs button[aria-selected="true"] span { color: #F3E8D4; }
+.menu-tabs button:focus-visible, .menu-poster:focus-visible, .menu-zoom-link:focus-visible { outline: 2px solid var(--saffron); outline-offset: 3px; }
+
+.menu-panel {
+  display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 56px); align-items: start;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: clamp(18px, 3vw, 40px); box-shadow: 0 30px 60px -44px rgba(70, 40, 20, .55);
+}
+.menu-panel[hidden] { display: none; }
+.menus:not(.js-on) .menu-panel + .menu-panel { margin-top: 28px; }
+.menu-poster {
+  position: sticky; top: 104px; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in;
+  border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 50px -28px rgba(70, 40, 20, .6);
+}
+.menu-poster img { display: block; width: 100%; height: auto; }
+.menu-poster span {
+  position: absolute; right: 12px; bottom: 12px; background: rgba(43, 38, 32, .82); color: #FBF5EA;
+  font-family: var(--sans); font-size: 0.66rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 0.5em 1em; border-radius: 999px;
+}
+.menu-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; padding-bottom: 1.4rem; border-bottom: 1px solid var(--line); }
+.menu-head h3 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.05; }
+.menu-head p { margin-top: 0.4rem; color: var(--ink-soft); font-family: var(--serif); font-style: italic; font-size: 1.25rem; }
+.menu-prices { display: flex; gap: 10px; flex-wrap: wrap; }
+.menu-price { background: var(--cream-deep); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.55rem 0.95rem; text-align: center; min-width: 92px; }
+.menu-price:first-child { background: var(--paprika); border-color: var(--paprika); color: #FBF5EA; }
+.menu-price strong { display: block; font-family: var(--serif); font-size: 1.9rem; font-weight: 600; line-height: 1; white-space: nowrap; }
+.menu-price span { display: block; margin-top: 4px; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; opacity: .85; }
+.menu-block { padding: 1.4rem 0; border-bottom: 1px solid var(--line-soft); }
+.menu-block h4 { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; margin-bottom: 0.8rem; }
+.menu-block h4 span { font-style: italic; font-weight: 500; color: var(--paprika); font-size: 0.82em; margin-left: 0.3em; }
+.menu-block h5 { font-family: var(--sans); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--saffron); margin-bottom: 0.55rem; }
+.menu-block ul { list-style: none; margin: 0; padding: 0; }
+.menu-block li { color: var(--ink); font-size: 0.98rem; line-height: 1.45; padding: 0.22rem 0; }
+.menu-cols { display: grid; gap: 1.2rem 1.8rem; }
+.menu-cols.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.menu-cols.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.menu-split { columns: 2; column-gap: 1.8rem; }
+.menu-split li { break-inside: avoid; }
+.menu-incl li { position: relative; padding-left: 1.3rem; }
+.menu-incl li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 7px; height: 7px; border-radius: 50%; background: var(--olive); }
+.menu-note { margin-top: 0.7rem; font-size: 0.86rem; font-style: italic; color: var(--ink-soft); }
+.menu-kids { background: var(--cream); margin: 1.2rem 0 0; padding: 1.2rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius); }
+.menu-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem 2rem; padding-top: 1.6rem; }
+.menu-zoom-link { background: none; border: 0; padding: 0; cursor: pointer; font-family: var(--sans); }
+
+.menu-lightbox { border: 0; padding: 0; background: transparent; max-width: min(94vw, 900px); max-height: 94vh; overflow: auto; border-radius: var(--radius); }
+.menu-lightbox::backdrop { background: rgba(25, 21, 17, .86); }
+.menu-lightbox img { display: block; width: 100%; height: auto; }
+.menu-lightbox-close {
+  position: sticky; top: 10px; float: right; margin: 10px 10px -54px 0; z-index: 2; width: 44px; height: 44px; border-radius: 50%;
+  border: 0; background: rgba(43, 38, 32, .85); color: #FBF5EA; font-size: 1.7rem; line-height: 1; cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .menu-panel { grid-template-columns: 1fr; }
+  .menu-poster { display: none; }
+  .menu-cols.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .menu-tabs { justify-content: stretch; }
+  .menu-tabs button { flex: 1 1 100%; flex-direction: row; justify-content: space-between; padding: 0.85rem 1.3rem; }
+  .menu-cols.three, .menu-cols.two { grid-template-columns: 1fr; }
+  .menu-split { columns: 1; }
+  .menu-prices { width: 100%; }
+  .menu-price { flex: 1 1 0; min-width: 0; }
+  .menu-actions .btn { width: 100%; text-align: center; justify-content: center; }
+}
